@@ -100,7 +100,7 @@ const dadJokeDialog = document.getElementById('dad-joke-dialog');
 const dadJokeStatus = document.getElementById('dad-joke-status');
 const dadJokeText = document.getElementById('dad-joke-text');
 const BACKGROUND_STORAGE_KEY = 'planning_poker_background';
-const ALLOWED_BACKGROUNDS = ['halloween', 'gopher', 'casino'];
+const ALLOWED_BACKGROUNDS = ['christmas', 'halloween', 'gopher', 'casino'];
 let secretQuizScriptPromise = null;
 
 const setSecretQuizAccess = hasAccess => {
@@ -354,7 +354,7 @@ socket.on('connect_error', (error) => {
 });
 
 window.addEventListener('load', async () => {
-    applyBackground(localStorage.getItem(BACKGROUND_STORAGE_KEY) || 'halloween');
+    applyBackground(localStorage.getItem(BACKGROUND_STORAGE_KEY) || 'christmas');
 
     try {
         const response = await fetch('/api/session');

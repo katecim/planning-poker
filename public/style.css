@@ -520,3 +520,13 @@ body.bg-halloween {
     background-repeat: no-repeat, repeat;
     background-attachment: fixed, fixed;
 }
+body.bg-christmas {
+    background-color: #37342f;
+    background-image:
+            linear-gradient(rgba(20, 18, 15, 0.4), rgba(20, 18, 15, 0.4)),
+            url('./assets/images/christmas.png');
+    background-position: center, center top;
+    background-size: cover, auto 100vh;
+    background-repeat: no-repeat, repeat;
+    background-attachment: fixed, fixed;
+}
